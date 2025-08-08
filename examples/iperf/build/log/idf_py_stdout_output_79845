@@ -1,0 +1,82 @@
+[1/5] cd /Users/refactored/mm-iot-esp32/examples/iperf/build/esp-idf/esptool_py && /Users/refactored/.espressif/python_env/idf5.1_py3.12_env/bin/python /Users/refactored/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /Users/refactored/mm-iot-esp32/examples/iperf/build/partition_table/partition-table.bin /Users/refactored/mm-iot-esp32/examples/iperf/build/iperf.bin
+iperf.bin binary size 0x101c30 bytes. Smallest app partition is 0x177000 bytes. 0x753d0 bytes (31%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /Users/refactored/mm-iot-esp32/examples/iperf/build/bootloader/esp-idf/esptool_py && /Users/refactored/.espressif/python_env/idf5.1_py3.12_env/bin/python /Users/refactored/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /Users/refactored/mm-iot-esp32/examples/iperf/build/bootloader/bootloader.bin
+Bootloader binary size 0x51f0 bytes. 0x2e10 bytes (36%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] cd /Users/refactored/esp/esp-idf/components/esptool_py && /opt/homebrew/bin/cmake -D IDF_PATH=/Users/refactored/esp/esp-idf -D "SERIAL_TOOL=/Users/refactored/.espressif/python_env/idf5.1_py3.12_env/bin/python;;/Users/refactored/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/Users/refactored/mm-iot-esp32/examples/iperf/build -P /Users/refactored/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32s3 -p /dev/tty.usbmodem101 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 iperf.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.8.1
+Serial port /dev/tty.usbmodem101
+Connecting...
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 98:3d:ae:e5:81:64
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x00111fff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 20976 bytes to 13325...
+Writing at 0x00000000... (100 %)
+Wrote 20976 bytes (13325 compressed) at 0x00000000 in 0.4 seconds (effective 414.3 kbit/s)...
+Hash of data verified.
+Compressed 1055792 bytes to 675638...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001aaa3... (4 %)
+Writing at 0x00020c32... (7 %)
+Writing at 0x00026eb0... (9 %)
+Writing at 0x0002ccf3... (11 %)
+Writing at 0x00032eff... (14 %)
+Writing at 0x00038b8a... (16 %)
+Writing at 0x0003e3e2... (19 %)
+Writing at 0x00043c9c... (21 %)
+Writing at 0x000495d3... (23 %)
+Writing at 0x0004eb50... (26 %)
+Writing at 0x000593f3... (28 %)
+Writing at 0x0005ea50... (30 %)
+Writing at 0x00064815... (33 %)
+Writing at 0x0006c4e3... (35 %)
+Writing at 0x00071c27... (38 %)
+Writing at 0x0007c765... (40 %)
+Writing at 0x000823de... (42 %)
+Writing at 0x0008a4d4... (45 %)
+Writing at 0x00090871... (47 %)
+Writing at 0x00096aad... (50 %)
+Writing at 0x0009c71a... (52 %)
+Writing at 0x000a2378... (54 %)
+Writing at 0x000a76a9... (57 %)
+Writing at 0x000ac41d... (59 %)
+Writing at 0x000b11d9... (61 %)
+Writing at 0x000b681e... (64 %)
+Writing at 0x000bba31... (66 %)
+Writing at 0x000c095f... (69 %)
+Writing at 0x000c592b... (71 %)
+Writing at 0x000cbdb5... (73 %)
+Writing at 0x000d16a4... (76 %)
+Writing at 0x000d6e85... (78 %)
+Writing at 0x000dc881... (80 %)
+Writing at 0x000e27b7... (83 %)
+Writing at 0x000e81c5... (85 %)
+Writing at 0x000eeca5... (88 %)
+Writing at 0x000f7409... (90 %)
+Writing at 0x000ff062... (92 %)
+Writing at 0x001047a3... (95 %)
+Writing at 0x0010a4bb... (97 %)
+Writing at 0x00110127... (100 %)
+Wrote 1055792 bytes (675638 compressed) at 0x00010000 in 7.3 seconds (effective 1151.2 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 105...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.1 seconds (effective 365.4 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

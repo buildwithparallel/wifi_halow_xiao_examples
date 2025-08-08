@@ -1,0 +1,268 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ce6b0
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3818,len:0x16e0
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xc00
+load:0x403cc700,len:0x2eb0
+entry 0x403c9908
+[0;32mI (27) boot: ESP-IDF v5.1.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jun 20 2025 16:23:45[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (38) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (87) boot: End of partition table[0m
+[0;32mI (91) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=80344h (525124) map[0m
+[0;32mI (193) esp_image: segment 1: paddr=0009036c vaddr=3fc9de00 size=03f4ch ( 16204) load[0m
+[0;32mI (197) esp_image: segment 2: paddr=000942c0 vaddr=40378000 size=0bd58h ( 48472) load[0m
+[0;32mI (210) esp_image: segment 3: paddr=000a0020 vaddr=42000020 size=8b7c0h (571328) map[0m
+[0;32mI (313) esp_image: segment 4: paddr=0012b7e8 vaddr=40383d58 size=09ff4h ( 40948) load[0m
+[0;32mI (331) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (332) boot: Disabling RNG early entropy source...[0m
+[0;32mI (343) cpu_start: Multicore app[0m
+[0;32mI (343) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (343) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (346) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (352) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (357) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (362) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (367) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (373) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (379) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (385) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (391) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (397) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (401) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (406) esp_psram: Speed: 80MHz[0m
+[0;32mI (410) cpu_start: Pro cpu up.[0m
+[0;32mI (414) cpu_start: Starting app cpu, entry point is 0x403799c0[0m
+[0;32mI (0) cpu_start: App cpu up.[0m
+[0;32mI (872) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (882) cpu_start: Pro cpu start user code[0m
+[0;32mI (882) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (882) cpu_start: Application information:[0m
+[0;32mI (885) cpu_start: Project name:     web_camera_serve[0m
+[0;32mI (890) cpu_start: App version:      2.6.4-3-gb8b7452-dirty[0m
+[0;32mI (897) cpu_start: Compile time:     Jun 20 2025 16:23:40[0m
+[0;32mI (903) cpu_start: ELF file SHA256:  283dae4eecc002c6...[0m
+[0;32mI (909) cpu_start: ESP-IDF:          v5.1.1[0m
+[0;32mI (914) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (918) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (923) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (928) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (935) heap_init: At 3FCA73F8 len 00042318 (264 KiB): DRAM[0m
+[0;32mI (941) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (948) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (954) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (961) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (969) spi_flash: detected chip: gd[0m
+[0;32mI (972) spi_flash: flash io: dio[0m
+[0;32mI (976) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (983) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (990) app_start: Starting scheduler on CPU0[0m
+[0;32mI (995) app_start: Starting scheduler on CPU1[0m
+[0;32mI (995) main_task: Started on CPU0[0m
+[0;32mI (1005) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1013) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:46:37)
+
+[0;32mI (1023) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1038) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1047) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1056) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1066) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9315 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10311) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10312) cam_hal: cam init ok[0m
+[0;32mI (10315) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10321) sccb: sccb_i2c_port=1[0m
+[0;32mI (10334) camera: Detected camera at address=0x30[0m
+[0;32mI (10337) camera: Detected OV2640 camera[0m
+[0;32mI (10337) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10423) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10423) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10430) cam_hal: cam config ok[0m
+[0;32mI (10433) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10529) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (966) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (974) spi_flash: detected chip: gd[0m
+[0;32mI (977) spi_flash: flash io: dio[0m
+[0;32mI (981) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (988) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (995) app_start: Starting scheduler on CPU0[0m
+[0;32mI (1000) app_start: Starting scheduler on CPU1[0m
+[0;32mI (1000) main_task: Started on CPU0[0m
+[0;32mI (1010) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1018) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:46:37)
+
+[0;32mI (1028) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1044) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1052) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1062) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1071) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9344 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10345) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10346) cam_hal: cam init ok[0m
+[0;32mI (10350) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10353) sccb: sccb_i2c_port=1[0m
+[0;32mI (10368) camera: Detected camera at address=0x30[0m
+[0;32mI (10371) camera: Detected OV2640 camera[0m
+[0;32mI (10371) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10457) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10457) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10464) cam_hal: cam config ok[0m
+[0;32mI (10467) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10559) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (1010) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1018) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:46:37)
+
+[0;32mI (1028) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1044) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1052) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1062) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1071) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9280 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10281) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10282) cam_hal: cam init ok[0m
+[0;32mI (10285) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10289) sccb: sccb_i2c_port=1[0m
+[0;32mI (10304) camera: Detected camera at address=0x30[0m
+[0;32mI (10307) camera: Detected OV2640 camera[0m
+[0;32mI (10307) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10395) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10396) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10402) cam_hal: cam config ok[0m
+[0;32mI (10406) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10497) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (15940) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (16740) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (17540) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (18340) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (19140) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (19940) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (20740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (21540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (22340) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (23140) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (23940) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (24740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (25540) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (26340) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (27140) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (27940) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (28740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (29540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (30340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (31140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (31940) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (32740) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (33540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (34340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (35140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (35940) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (36740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (37540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (38340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (39140) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (39940) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (40740) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (41540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (42340) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (43140) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (43940) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (44740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (45540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (46340) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (47140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (47940) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (48740) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (49540) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (50340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (51140) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (51940) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (52740) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (53540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (54340) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (55140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (55940) esp32-cam Webserver: MJPG: 5KB 799ms (1.3fps)[0m
+[0;32mI (56740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (57540) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (58340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (59140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (59940) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (60740) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (61540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (62340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (63140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (63940) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (64740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (65540) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (66340) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (67140) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (67940) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (68740) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (69540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (70340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (71140) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (71940) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (72740) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (73540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (74340) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (75140) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (75940) esp32-cam Webserver: MJPG: 5KB 800ms (1.2fps)[0m
+[0;32mI (76740) esp32-cam Webserver: MJPG: 6KB 799ms (1.3fps)[0m
+[0;32mI (77540) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (78340) esp32-cam Webserver: MJPG: 6KB 800ms (1.2fps)[0m
+[0;32mI (79140) esp32-cam Webse

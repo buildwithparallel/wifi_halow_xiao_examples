@@ -1,0 +1,1129 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403ce6b0
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3818,len:0x16e0
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xc00
+load:0x403cc700,len:0x2eb0
+entry 0x403c9908
+[0;32mI (27) boot: ESP-IDF v5.1.1 2nd stage bootloader[0m
+[0;32mI (27) boot: compile time Jun 20 2025 16:23:45[0m
+[0;32mI (27) boot: Multicore bootloader[0m
+[0;32mI (30) boot: chip revision: v0.2[0m
+[0;32mI (34) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (38) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (48) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (57) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (72) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (87) boot: End of partition table[0m
+[0;32mI (91) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=80324h (525092) map[0m
+[0;32mI (193) esp_image: segment 1: paddr=0009034c vaddr=3fc9de00 size=03f4ch ( 16204) load[0m
+[0;32mI (197) esp_image: segment 2: paddr=000942a0 vaddr=40378000 size=0bd78h ( 48504) load[0m
+[0;32mI (210) esp_image: segment 3: paddr=000a0020 vaddr=42000020 size=8b7c8h (571336) map[0m
+[0;32mI (313) esp_image: segment 4: paddr=0012b7f0 vaddr=40383d78 size=09fd4h ( 40916) load[0m
+[0;32mI (331) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (332) boot: Disabling RNG early entropy source...[0m
+[0;32mI (343) cpu_start: Multicore app[0m
+[0;32mI (343) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (344) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (347) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (352) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (357) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (363) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (368) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (373) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (379) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (385) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (391) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (397) MSPI Timing: PSRAM timing tuning index: 5[0m
+[0;32mI (401) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (406) esp_psram: Speed: 80MHz[0m
+[0;32mI (410) cpu_start: Pro cpu up.[0m
+[0;32mI (414) cpu_start: Starting app cpu, entry point is 0x403799c0[0m
+[0;32mI (0) cpu_start: App cpu up.[0m
+[0;32mI (872) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (882) cpu_start: Pro cpu start user code[0m
+[0;32mI (882) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (882) cpu_start: Application information:[0m
+[0;32mI (885) cpu_start: Project name:     web_camera_serve[0m
+[0;32mI (890) cpu_start: App version:      2.6.4-3-gb8b7452-dirty[0m
+[0;32mI (897) cpu_start: Compile time:     Jun 20 2025 16:23:40[0m
+[0;32mI (903) cpu_start: ELF file SHA256:  e7ed9fc7de2bcf83...[0m
+[0;32mI (909) cpu_start: ESP-IDF:          v5.1.1[0m
+[0;32mI (914) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (918) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (923) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (928) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (935) heap_init: At 3FCA73F8 len 00042318 (264 KiB): DRAM[0m
+[0;32mI (941) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (948) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (954) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (961) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (969) spi_flash: detected chip: gd[0m
+[0;32mI (972) spi_flash: flash io: dio[0m
+[0;32mI (976) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (983) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (990) app_start: Starting scheduler on CPU0[0m
+[0;32mI (995) app_start: Starting scheduler on CPU1[0m
+[0;32mI (995) main_task: Started on CPU0[0m
+[0;32mI (1005) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1013) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:24:32)
+
+[0;32mI (1023) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1038) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1047) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1056) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1066) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 20051 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (21047) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (21047) cam_hal: cam init ok[0m
+[0;32mI (21051) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (21055) sccb: sccb_i2c_port=1[0m
+[0;32mI (21070) camera: Detected camera at address=0x30[0m
+[0;32mI (21074) camera: Detected OV2640 camera[0m
+[0;32mI (21074) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (21160) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (21161) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (21167) cam_hal: cam config ok[0m
+[0;32mI (21171) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (21263) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (953) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (959) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (967) spi_flash: detected chip: gd[0m
+[0;32mI (971) spi_flash: flash io: dio[0m
+[0;32mI (975) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (982) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (989) app_start: Starting scheduler on CPU0[0m
+[0;32mI (994) app_start: Starting scheduler on CPU1[0m
+[0;32mI (994) main_task: Started on CPU0[0m
+[0;32mI (1004) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1012) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:24:32)
+
+[0;32mI (1022) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1037) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1046) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1055) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1065) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9343 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10338) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10339) cam_hal: cam init ok[0m
+[0;32mI (10342) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10347) sccb: sccb_i2c_port=1[0m
+[0;32mI (10361) camera: Detected camera at address=0x30[0m
+[0;32mI (10364) camera: Detected OV2640 camera[0m
+[0;32mI (10364) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10452) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10453) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10460) cam_hal: cam config ok[0m
+[0;32mI (10463) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10553) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (871) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (880) cpu_start: Pro cpu start user code[0m
+[0;32mI (880) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (880) cpu_start: Application information:[0m
+[0;32mI (883) cpu_start: Project name:     web_camera_serve[0m
+[0;32mI (889) cpu_start: App version:      2.6.4-3-gb8b7452-dirty[0m
+[0;32mI (895) cpu_start: Compile time:     Jun 20 2025 16:23:40[0m
+[0;32mI (901) cpu_start: ELF file SHA256:  e7ed9fc7de2bcf83...[0m
+[0;32mI (907) cpu_start: ESP-IDF:          v5.1.1[0m
+[0;32mI (912) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (917) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (922) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (926) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (934) heap_init: At 3FCA73F8 len 00042318 (264 KiB): DRAM[0m
+[0;32mI (940) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (947) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (953) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (959) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (967) spi_flash: detected chip: gd[0m
+[0;32mI (971) spi_flash: flash io: dio[0m
+[0;32mI (975) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (982) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (989) app_start: Starting scheduler on CPU0[0m
+[0;32mI (994) app_start: Starting scheduler on CPU1[0m
+[0;32mI (994) main_task: Started on CPU0[0m
+[0;32mI (1004) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1012) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:24:32)
+
+[0;32mI (1022) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1037) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1046) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1055) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1065) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9370 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10365) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10366) cam_hal: cam init ok[0m
+[0;32mI (10370) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10373) sccb: sccb_i2c_port=1[0m
+[0;32mI (10388) camera: Detected camera at address=0x30[0m
+[0;32mI (10391) camera: Detected OV2640 camera[0m
+[0;32mI (10391) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10477) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10478) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10484) cam_hal: cam config ok[0m
+[0;32mI (10488) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10578) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (15977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (16777) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (17577) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (18377) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (19177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (19977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (20777) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (21577) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (22377) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (23177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (23977) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (24777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (25577) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (26377) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (27177) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (27977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (28777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (29577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (30377) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (31177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (31977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (32777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (33577) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (34377) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (35177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (35977) esp32-cam Webserver: MJPG: 4KB 799ms (1.3fps)[0m
+[0;32mI (36777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (37577) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (38377) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (39177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (39977) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (40777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (41577) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (42377) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (43177) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (43977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (44777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (45577) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (46377) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (47177) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (47977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (48777) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (49577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (50377) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (51177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (51977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (52777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (53577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (54377) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (55177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (55977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (56777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (57577) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (58377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (59177) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (59977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (60777) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (61577) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (62377) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (63177) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (63977) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (64777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (65577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (66377) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (67177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (67977) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (68777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (69577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (70377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (71177) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (71977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (72777) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (73577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (74377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (75177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (75977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (76777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (77577) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (78377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (79177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (79977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (80777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (81577) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (82377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (83177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (83977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (84777) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (85577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (86377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (87177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (87977) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (88777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (89577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (90377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (91177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (91977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (92777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (93577) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (94377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (95177) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (95977) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (96777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (97577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (98377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (99177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (99977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (100777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (101577) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (102377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (103177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (103977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (104777) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (105577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (106377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (107177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (107977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (108777) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (109577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (110377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (111177) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (111977) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (112777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (113577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (114377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (115177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (115977) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (116777) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (117577) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (118377) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (119177) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (119977) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (120777) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (121578) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (122378) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (123178) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (123978) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (124778) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (125578) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (126378) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (127178) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (127978) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (128779) esp32-cam Webserver: MJPG: 3KB 801ms (1.2fps)[0m
+[0;32mI (129579) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (130379) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (131179) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (131979) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (132779) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (133580) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (134380) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (135180) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (135980) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (136780) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (137580) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (138380) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (139180) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (139980) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (140781) esp32-cam Webserver: MJPG: 3KB 801ms (1.2fps)[0m
+[0;32mI (141581) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (142381) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (143181) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (143981) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (144781) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (145581) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (146381) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (147181) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (147981) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (148781) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (149581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (150381) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (151181) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (151981) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (152781) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (153581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (154381) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (155181) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (155981) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (156781) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (157581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (158381) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (159181) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (159981) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (160781) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (161581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (162381) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (163181) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (163981) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (164781) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (165581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (166381) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (167181) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (167981) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (168781) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (169581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (170381) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (171181) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (171981) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (172781) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (173581) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+WLAN STA disabled
+Link is down. Time: 174309 ms
+[0;33mW (175580) esp32-cam Webserver: Wi-Fi disconnected, stopping server and attempting reconnect[0m
+[0;33mW (176299) httpd_txrx: httpd_sock_err: error in send : 118[0m
+[0;33mW (176299) esp32-cam Webserver: Stream send error 1/5[0m
+[0;33mW (176300) httpd_uri: httpd_uri: uri handler execution failed[0m
+[0;32mI (176399) gpio: GPIO[9]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (176400) gpio: GPIO[8]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (176407) gpio: GPIO[7]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+MMOSAL Assert, CPU 0 (current core) backtrace
+
+Backtrace: 0x42009D88:0x3FCAAE50 0x4200B82F:0x3FCAAE70 0x4200B729:0x3FCAAFD0 0x420862EB:0x3FCAAFF0 0x40384225:0x3FCAB020
+
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x3 (RTC_SW_SYS_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40379dd8
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3818,len:0x16e0
+load:0x403c9700,len:0x4
+load:0x403c9704,len:0xc00
+load:0x403cc700,len:0x2eb0
+entry 0x403c9908
+[0;32mI (26) boot: ESP-IDF v5.1.1 2nd stage bootloader[0m
+[0;32mI (26) boot: compile time Jun 20 2025 16:23:45[0m
+[0;32mI (26) boot: Multicore bootloader[0m
+[0;32mI (29) boot: chip revision: v0.2[0m
+[0;32mI (33) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (38) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32s3: SPI Flash Size : 8MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (56) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (71) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00400000[0m
+[0;32mI (86) boot: End of partition table[0m
+[0;32mI (90) esp_image: segment 0: paddr=00010020 vaddr=3c090020 size=80324h (525092) map[0m
+[0;32mI (193) esp_image: segment 1: paddr=0009034c vaddr=3fc9de00 size=03f4ch ( 16204) load[0m
+[0;32mI (197) esp_image: segment 2: paddr=000942a0 vaddr=40378000 size=0bd78h ( 48504) load[0m
+[0;32mI (209) esp_image: segment 3: paddr=000a0020 vaddr=42000020 size=8b7c8h (571336) map[0m
+[0;32mI (312) esp_image: segment 4: paddr=0012b7f0 vaddr=40383d78 size=09fd4h ( 40916) load[0m
+[0;32mI (331) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (331) boot: Disabling RNG early entropy source...[0m
+[0;32mI (342) cpu_start: Multicore app[0m
+[0;32mI (343) octal_psram: vendor id    : 0x0d (AP)[0m
+[0;32mI (343) octal_psram: dev id       : 0x02 (generation 3)[0m
+[0;32mI (346) octal_psram: density      : 0x03 (64 Mbit)[0m
+[0;32mI (352) octal_psram: good-die     : 0x01 (Pass)[0m
+[0;32mI (357) octal_psram: Latency      : 0x01 (Fixed)[0m
+[0;32mI (362) octal_psram: VCC          : 0x01 (3V)[0m
+[0;32mI (367) octal_psram: SRF          : 0x01 (Fast Refresh)[0m
+[0;32mI (373) octal_psram: BurstType    : 0x01 (Hybrid Wrap)[0m
+[0;32mI (379) octal_psram: BurstLen     : 0x01 (32 Byte)[0m
+[0;32mI (384) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)[0m
+[0;32mI (390) octal_psram: DriveStrength: 0x00 (1/1)[0m
+[0;32mI (396) MSPI Timing: PSRAM timing tuning index: 4[0m
+[0;32mI (401) esp_psram: Found 8MB PSRAM device[0m
+[0;32mI (406) esp_psram: Speed: 80MHz[0m
+[0;32mI (410) cpu_start: Pro cpu up.[0m
+[0;32mI (413) cpu_start: Starting app cpu, entry point is 0x403799c0[0m
+[0;32mI (0) cpu_start: App cpu up.[0m
+[0;32mI (865) esp_psram: SPI SRAM memory test OK[0m
+[0;32mI (875) cpu_start: Pro cpu start user code[0m
+[0;32mI (875) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (875) cpu_start: Application information:[0m
+[0;32mI (878) cpu_start: Project name:     web_camera_serve[0m
+[0;32mI (883) cpu_start: App version:      2.6.4-3-gb8b7452-dirty[0m
+[0;32mI (890) cpu_start: Compile time:     Jun 20 2025 16:23:40[0m
+[0;32mI (896) cpu_start: ELF file SHA256:  e7ed9fc7de2bcf83...[0m
+[0;32mI (902) cpu_start: ESP-IDF:          v5.1.1[0m
+[0;32mI (907) cpu_start: Min chip rev:     v0.0[0m
+[0;32mI (911) cpu_start: Max chip rev:     v0.99 [0m
+[0;32mI (916) cpu_start: Chip rev:         v0.2[0m
+[0;32mI (921) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (928) heap_init: At 3FCA73F8 len 00042318 (264 KiB): DRAM[0m
+[0;32mI (934) heap_init: At 3FCE9710 len 00005724 (21 KiB): STACK/DRAM[0m
+[0;32mI (941) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (947) heap_init: At 600FE010 len 00001FD8 (7 KiB): RTCRAM[0m
+[0;32mI (954) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator[0m
+[0;32mI (962) spi_flash: detected chip: gd[0m
+[0;32mI (965) spi_flash: flash io: dio[0m
+[0;32mI (969) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (976) sleep: Enable automatic switching of GPIO sleep configuration[0m
+Failure 0 logged at pc 0x00000000, lr 0x4200b72c, line 89 in 00000000
+    0x00000000
+    0x00000000
+    0x00000000
+    0x00000000
+[0;32mI (995) app_start: Starting scheduler on CPU0[0m
+[0;32mI (1000) app_start: Starting scheduler on CPU1[0m
+[0;32mI (1000) main_task: Started on CPU0[0m
+[0;32mI (1010) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations[0m
+[0;32mI (1018) main_task: Calling app_main()[0m
+
+
+Web Camera Serve Demo (Built Jun 20 2025 17:24:32)
+
+[0;32mI (1028) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1044) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1052) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1062) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1071) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connecting
+WLAN STA connecting
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 92656 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (93657) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (93658) cam_hal: cam init ok[0m
+[0;32mI (93661) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (93666) sccb: sccb_i2c_port=1[0m
+[0;32mI (93680) camera: Detected camera at address=0x30[0m
+[0;32mI (93683) camera: Detected OV2640 camera[0m
+[0;32mI (93683) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (93769) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (93770) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (93776) cam_hal: cam config ok[0m
+[0;32mI (93780) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (93870) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (1022) gpio: GPIO[1]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Initialize IPv4 using DHCP...
+Initialize IPv6 using Autoconfig...
+[0;32mI (1037) gpio: GPIO[2]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1046) gpio: GPIO[4]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (1055) gpio: GPIO[5]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 1| Intr:0 [0m
+[0;32mI (1065) gpio: GPIO[3]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+Actual SPI CLK 40000kHz
+Morse LwIP interface initialised. MAC address 14:80:cc:2d:9c:10
+Morse firmware version 1.13.1, morselib version 2.6.4-esp32, Morse chip ID 0x306
+
+Attempting to connect to meshlink with passphrase subscribe
+This may take some time (~30 seconds)
+WLAN STA connecting
+WLAN STA connected
+Link is up. Time: 9330 ms, IP: 192.168.1.162, Netmask: 255.255.255.0, Gateway: 192.168.1.1
+[0;32mI (10325) s3 ll_cam: DMA Channel=2[0m
+[0;32mI (10326) cam_hal: cam init ok[0m
+[0;32mI (10329) sccb: pin_sda 40 pin_scl 39[0m
+[0;32mI (10333) sccb: sccb_i2c_port=1[0m
+[0;32mI (10348) camera: Detected camera at address=0x30[0m
+[0;32mI (10352) camera: Detected OV2640 camera[0m
+[0;32mI (10352) camera: Camera PID=0x26 VER=0x42 MIDL=0x7f MIDH=0xa2[0m
+[0;32mI (10437) cam_hal: buffer_size: 16384, half_buffer_size: 1024, node_buffer_size: 1024, node_cnt: 16, total_cnt: 15[0m
+[0;32mI (10437) cam_hal: Allocating 15360 Byte frame buffer in PSRAM[0m
+[0;32mI (10444) cam_hal: cam config ok[0m
+[0;32mI (10448) ov2640: Set PLL: clk_2x: 0, clk_div: 0, pclk_auto: 0, pclk_div: 8[0m
+[0;32mI (10537) esp32-cam Webserver: ESP32 CAM Web Server is up and running
+[0m
+[0;32mI (12855) esp32-cam Webserver: MJPG: 4KB 799ms (1.3fps)[0m
+[0;32mI (13655) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (14455) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (15255) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (16055) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (16855) esp32-cam Webserver: MJPG: 4KB 799ms (1.3fps)[0m
+[0;32mI (17655) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (18455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (19255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (20055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (20855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (21655) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (22455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (23255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (24055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (24855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (25655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (26455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (27255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (28055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (28855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (29655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (30455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (31255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (32055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (32855) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (33655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (34455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (35255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (36055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (36855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (37655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (38455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (39255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (40055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (40855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (41655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (42455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (43255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (44055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (44855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (45655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (46455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (47255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (48055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (48855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (49655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (50455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (51255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (52055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (52855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (53655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (54455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (55255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (56055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (56855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (57655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (58455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (59255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (60055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (60855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (61655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (62455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (63255) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (64055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (64855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (65655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (66455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (67255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (68055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (68855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (69655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (70455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (71255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (72055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (72855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (73655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (74455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (75255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (76055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (76855) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (77655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (78455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (79255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (80055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (80855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (81655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (82455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (83255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (84055) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (84855) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (85655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (86455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (87255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (88055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (88855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (89655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (90455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (91255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (92055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (92855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (93655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (94455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (95255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (96055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (96855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (97655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (98455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (99255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (100055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (100855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (101655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (102455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (103255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (104055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (104855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (105655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (106455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (107255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (108055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (108855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (109655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (110455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (111255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (112055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (112855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (113655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (114455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (115255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (116055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (116855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (117655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (118455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (119255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (120055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (120855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (121655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (122455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (123255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (124055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (124855) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (125655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (126455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (127255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (128055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (128855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (129655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (130455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (131255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (132055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (132855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (133655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (134455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (135255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (136055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (136855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (137655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (138455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (139255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (140055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (140855) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (141655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (142455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (143255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (144055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (144855) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (145655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (146455) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (147255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (148055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (148855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (149655) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (150455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (151255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (152055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (152855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (153655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (154455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (155255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (156055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (156855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (157655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (158455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (159255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (160055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (160855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (161655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (162455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (163255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (164055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (164855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (165655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (166455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (167255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (168055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (168855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (169655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (170455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (171255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (172055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (172855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (173655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (174455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (175255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (176055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (176855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (177655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (178455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (179255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (180055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (180855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (181655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (182455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (183255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (184055) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (184855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (185655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (186455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (187255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (188055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (188855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (189655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (190455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (191255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (192055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (192855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (193655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (194455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (195255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (196055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (196855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (197655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (198455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (199255) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (200055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (200855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (201655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (202455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (203255) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (204055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (204855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (205655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (206455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (207255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (208055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (208855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (209655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (210455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (211255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (212055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (212855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (213655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (214455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (215255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (216055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (216855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (217655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (218455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (219255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (220055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (220855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (221655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (222455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (223255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (224055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (224855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (225655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (226455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (227255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (228055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (228855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (229655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (230455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (231255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (232055) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (232855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (233655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (234455) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (235255) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (236055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (236855) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (237655) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (238455) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (239255) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (240055) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (240856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (241656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (242456) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (243256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (244056) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (244856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (245656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (246456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (247256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (248056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (248856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (249656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (250456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (251256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (252056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (252856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (253656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (254456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (255256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (256056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (256856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (257656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (258456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (259256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (260056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (260856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (261656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (262456) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (263256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (264056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (264856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (265656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (266456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (267256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (268056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (268856) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (269656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (270456) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (271256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (272056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (272856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (273656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (274456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (275256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (276056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (276856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (277656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (278456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (279256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (280056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (280856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (281656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (282456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (283256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (284056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (284856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (285656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (286456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (287256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (288056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (288856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (289656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (290456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (291256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (292056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (292856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (293656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (294456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (295256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (296056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (296856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (297656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (298456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (299256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (300056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (300856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (301656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (302456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (303256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (304056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (304856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (305656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (306456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (307256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (308056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (308856) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (309656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (310456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (311256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (312056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (312856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (313656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (314456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (315256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (316056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (316856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (317656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (318456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (319256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (320056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (320856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (321656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (322456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (323256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (324056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (324856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (325656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (326456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (327256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (328056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (328856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (329656) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (330456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (331256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (332056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (332856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (333656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (334456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (335256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (336056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (336856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (337656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (338456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (339256) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (340056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (340856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (341656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (342456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (343256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (344056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (344856) esp32-cam Webserver: MJPG: 3KB 799ms (1.3fps)[0m
+[0;32mI (345656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (346456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (347256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (348056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (348856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (349656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (350456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (351256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (352056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (352856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (353656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (354456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (355256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (356056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (356856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (357656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (358456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (359256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (360056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (360856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (361656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (362456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (363256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (364056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (364856) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (365656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (366456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (367256) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (368056) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (368856) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (369656) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (370456) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (371256) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (372056) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (372856) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (373656) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (374456) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (375256) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (376056) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (376856) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (377656) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (378456) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (379256) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (380056) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (380856) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (381656) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (382456) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (383256) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (384056) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (384856) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (385656) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (386457) esp32-cam Webserver: MJPG: 2KB 801ms (1.2fps)[0m
+[0;32mI (387257) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (388057) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (388857) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (389657) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (392346) esp32-cam Webserver: MJPG: 2KB 2689ms (0.4fps)[0m
+[0;32mI (393146) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (393946) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (394746) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (395546) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (396346) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (397146) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (397946) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (398746) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (399546) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (400346) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (401146) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (401946) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (402746) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (403546) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (404346) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (405146) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (405947) esp32-cam Webserver: MJPG: 2KB 801ms (1.2fps)[0m
+[0;32mI (406747) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (407547) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (408347) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (409147) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (409947) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (410747) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (411547) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (412347) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (413147) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (413947) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (414747) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (415547) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (416348) esp32-cam Webserver: MJPG: 2KB 801ms (1.2fps)[0m
+[0;32mI (417148) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (417948) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (418748) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (419548) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (420348) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (421148) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (421948) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (422748) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (423548) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (424348) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (425148) esp32-cam Webserver: MJPG: 2KB 799ms (1.3fps)[0m
+[0;32mI (425948) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (426748) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (427548) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (428348) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (429148) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (429948) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (430748) esp32-cam Webserver: MJPG: 2KB 800ms (1.2fps)[0m
+[0;32mI (431548) esp32-cam Webserver: MJPG: 3KB 800ms (1.2fps)[0m
+[0;32mI (432348) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (433148) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (433948) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (434748) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (435548) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (436348) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (437148) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (437948) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (438748) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (439548) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (440348) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (441148) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (441948) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (442748) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (443548) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (444348) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (445149) esp32-cam Webserver: MJPG: 4KB 801ms (1.2fps)[0m
+[0;32mI (445949) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (446749) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (447549) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (448349) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (449149) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (449949) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (450749) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (451549) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (452349) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (453150) esp32-cam Webserver: MJPG: 4KB 801ms (1.2fps)[0m
+[0;32mI (453950) esp32-cam Webserver: MJPG: 4KB 799ms (1.3fps)[0m
+[0;32mI (454750) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (455550) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (456351) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (457151) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32mI (457952) esp32-cam Webserver: MJPG: 4KB 800ms (1.2fps)[0m
+[0;32m

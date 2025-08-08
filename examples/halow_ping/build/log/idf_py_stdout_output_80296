@@ -1,0 +1,66 @@
+-- MMIOT_ROOT: /Users/refactored/mm-iot-esp32
+-- IDF_TARGET is not set, guessed 'esp32s3' from sdkconfig '/Users/refactored/mm-iot-esp32/examples/halow_ping/sdkconfig'
+-- Found Git: /usr/bin/git (found version "2.39.3 (Apple Git-146)")
+-- The C compiler identification is GNU 12.2.0
+-- The CXX compiler identification is GNU 12.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /Users/refactored/.espressif/tools/xtensa-esp32s3-elf/esp-12.2.0_20230208/xtensa-esp32s3-elf/bin/xtensa-esp32s3-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Users/refactored/.espressif/tools/xtensa-esp32s3-elf/esp-12.2.0_20230208/xtensa-esp32s3-elf/bin/xtensa-esp32s3-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Users/refactored/.espressif/tools/xtensa-esp32s3-elf/esp-12.2.0_20230208/xtensa-esp32s3-elf/bin/xtensa-esp32s3-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Building ESP-IDF components for target esp32s3
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/mm_shims for dependency "mm_shims", specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmipal for dependency "mmipal", specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmiperf for dependency "mmiperf", specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmutils for dependency "mmutils", specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/morselib for dependency "morselib", specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmutils for dependency "mmutils"(introduced by component "mm_shims"), specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmutils for dependency "mmutils"(introduced by component "mmipal"), specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmipal for dependency "mmipal"(introduced by component "mmiperf"), specified in /Users/refactored/mm-iot-esp32/examples/halow_ping/main/idf_component.yml
+NOTICE: Using component placed at /Users/refactored/mm-iot-esp32/framework/src/mmutils for dependency "mmutils"(introduced by component "mmipal")
+NOTICE: Processing 7 dependencies:
+NOTICE: [1/7] mm_shims (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/mm_shims)
+NOTICE: [2/7] mmipal (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/src/mmipal)
+NOTICE: [3/7] mmiperf (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/src/mmiperf)
+NOTICE: [4/7] mmpktmem (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/src/mmpktmem)
+NOTICE: [5/7] mmutils (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/src/mmutils)
+NOTICE: [6/7] morselib (2.6.4-esp32) (/Users/refactored/mm-iot-esp32/framework/morselib)
+NOTICE: [7/7] idf (5.1.1)
+-- Project sdkconfig file /Users/refactored/mm-iot-esp32/examples/halow_ping/sdkconfig
+Loading defaults file /Users/refactored/mm-iot-esp32/examples/halow_ping/sdkconfig.defaults...
+Loading defaults file /Users/refactored/mm-iot-esp32/examples/halow_ping/sdkconfig.defaults.esp32s3...
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of time_t
+-- Check size of time_t - done
+-- Found Python3: /Users/refactored/.espressif/python_env/idf5.1_py3.12_env/bin/python (found version "3.12.3") found components: Interpreter
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- App "iperf" version: 2.6.4-3-gb8b7452-dirty
+-- Adding linker script /Users/refactored/mm-iot-esp32/examples/halow_ping/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_system/ld/esp32s3/sections.ld.in
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.api.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.libgcc.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.newlib.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/esp_rom/esp32s3/ld/esp32s3.rom.version.ld
+-- Adding linker script /Users/refactored/esp/esp-idf/components/soc/esp32s3/ld/esp32s3.peripherals.ld
+-- Using BCF for MM6108_MF16858_US
+-- Component idf::mm_shims will be linked with -Wl,--whole-archive
+-- Component idf::morselib will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_coex esp_common esp_eth esp_event esp_gdbstub esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_system esp_timer esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 json log lwip main mbedtls mm_shims mmipal mmiperf mmpktmem mmutils morselib mqtt newlib nvs_flash openthread partition_table perfmon protobuf-c protocomm pthread sdmmc soc spi_flash spiffs tcp_transport touch_element ulp unity usb vfs wear_levelling wifi_provisioning wpa_supplicant xtensa
+-- Component paths: /Users/refactored/esp/esp-idf/components/app_trace /Users/refactored/esp/esp-idf/components/app_update /Users/refactored/esp/esp-idf/components/bootloader /Users/refactored/esp/esp-idf/components/bootloader_support /Users/refactored/esp/esp-idf/components/bt /Users/refactored/esp/esp-idf/components/cmock /Users/refactored/esp/esp-idf/components/console /Users/refactored/esp/esp-idf/components/cxx /Users/refactored/esp/esp-idf/components/driver /Users/refactored/esp/esp-idf/components/efuse /Users/refactored/esp/esp-idf/components/esp-tls /Users/refactored/esp/esp-idf/components/esp_adc /Users/refactored/esp/esp-idf/components/esp_app_format /Users/refactored/esp/esp-idf/components/esp_coex /Users/refactored/esp/esp-idf/components/esp_common /Users/refactored/esp/esp-idf/components/esp_eth /Users/refactored/esp/esp-idf/components/esp_event /Users/refactored/esp/esp-idf/components/esp_gdbstub /Users/refactored/esp/esp-idf/components/esp_hid /Users/refactored/esp/esp-idf/components/esp_http_client /Users/refactored/esp/esp-idf/components/esp_http_server /Users/refactored/esp/esp-idf/components/esp_https_ota /Users/refactored/esp/esp-idf/components/esp_https_server /Users/refactored/esp/esp-idf/components/esp_hw_support /Users/refactored/esp/esp-idf/components/esp_lcd /Users/refactored/esp/esp-idf/components/esp_local_ctrl /Users/refactored/esp/esp-idf/components/esp_mm /Users/refactored/esp/esp-idf/components/esp_netif /Users/refactored/esp/esp-idf/components/esp_netif_stack /Users/refactored/esp/esp-idf/components/esp_partition /Users/refactored/esp/esp-idf/components/esp_phy /Users/refactored/esp/esp-idf/components/esp_pm /Users/refactored/esp/esp-idf/components/esp_psram /Users/refactored/esp/esp-idf/components/esp_ringbuf /Users/refactored/esp/esp-idf/components/esp_rom /Users/refactored/esp/esp-idf/components/esp_system /Users/refactored/esp/esp-idf/components/esp_timer /Users/refactored/esp/esp-idf/components/esp_wifi /Users/refactored/esp/esp-idf/components/espcoredump /Users/refactored/esp/esp-idf/components/esptool_py /Users/refactored/esp/esp-idf/components/fatfs /Users/refactored/esp/esp-idf/components/freertos /Users/refactored/esp/esp-idf/components/hal /Users/refactored/esp/esp-idf/components/heap /Users/refactored/esp/esp-idf/components/http_parser /Users/refactored/esp/esp-idf/components/idf_test /Users/refactored/esp/esp-idf/components/ieee802154 /Users/refactored/esp/esp-idf/components/json /Users/refactored/esp/esp-idf/components/log /Users/refactored/esp/esp-idf/components/lwip /Users/refactored/mm-iot-esp32/examples/halow_ping/main /Users/refactored/esp/esp-idf/components/mbedtls /Users/refactored/mm-iot-esp32/framework/mm_shims /Users/refactored/mm-iot-esp32/framework/src/mmipal /Users/refactored/mm-iot-esp32/framework/src/mmiperf /Users/refactored/mm-iot-esp32/framework/src/mmpktmem /Users/refactored/mm-iot-esp32/framework/src/mmutils /Users/refactored/mm-iot-esp32/framework/morselib /Users/refactored/esp/esp-idf/components/mqtt /Users/refactored/esp/esp-idf/components/newlib /Users/refactored/esp/esp-idf/components/nvs_flash /Users/refactored/esp/esp-idf/components/openthread /Users/refactored/esp/esp-idf/components/partition_table /Users/refactored/esp/esp-idf/components/perfmon /Users/refactored/esp/esp-idf/components/protobuf-c /Users/refactored/esp/esp-idf/components/protocomm /Users/refactored/esp/esp-idf/components/pthread /Users/refactored/esp/esp-idf/components/sdmmc /Users/refactored/esp/esp-idf/components/soc /Users/refactored/esp/esp-idf/components/spi_flash /Users/refactored/esp/esp-idf/components/spiffs /Users/refactored/esp/esp-idf/components/tcp_transport /Users/refactored/esp/esp-idf/components/touch_element /Users/refactored/esp/esp-idf/components/ulp /Users/refactored/esp/esp-idf/components/unity /Users/refactored/esp/esp-idf/components/usb /Users/refactored/esp/esp-idf/components/vfs /Users/refactored/esp/esp-idf/components/wear_levelling /Users/refactored/esp/esp-idf/components/wifi_provisioning /Users/refactored/esp/esp-idf/components/wpa_supplicant /Users/refactored/esp/esp-idf/components/xtensa
+-- Configuring done (3.1s)
+-- Generating done (0.4s)
+-- Build files have been written to: /Users/refactored/mm-iot-esp32/examples/halow_ping/build
